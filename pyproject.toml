@@ -1,0 +1,23 @@
+[project]
+name = "aldnsecurities"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AL-DN", email = "aldensahi50@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "pandas-market-calendars>=5.7.2",
+    "pydantic>=2.14.4",
+    "requests>=2.34.2",
+    "yfinance>=1.8.0",
+]
+
+[project.scripts]
+aldnsecurities = "aldnsecurities:main"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
